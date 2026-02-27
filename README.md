@@ -15,3 +15,20 @@ Due to regional restrictions accessing Binance Futures Testnet from India, order
 - Exception handling
 
 ## Project Structure
+## How to Run
+
+### Market Order Example
+```bash
+python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
+```
+
+### Limit Order Example
+```bash
+python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 60000
+```
+
+## Future Improvements
+- Real Testnet API integration
+- Stop-Loss / Take-Profit support
+- Leverage parameter support
+- Enhanced CLI prompts
