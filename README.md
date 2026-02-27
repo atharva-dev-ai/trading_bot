@@ -1,13 +1,17 @@
 # Binance Futures Trading Bot (Simulated)
 
-This project demonstrates a structured CLI trading bot architecture.
+## Overview
+This project demonstrates a structured CLI-based trading bot architecture designed for Binance Futures (USDT-M).
 
-Due to regional restrictions accessing Binance Futures Testnet, 
-order execution is simulated while maintaining full API structure.
+Due to regional restrictions accessing Binance Futures Testnet from India, order execution is simulated while preserving full API structure, validation logic, and logging behavior.
 
-Features:
-- MARKET and LIMIT orders
-- BUY and SELL support
-- CLI interface
-- Logging
+## Features
+- Supports MARKET and LIMIT orders
+- BUY and SELL side support
+- CLI-based interface using argparse
+- Structured modular architecture
 - Input validation
+- Logging to file (trading_bot.log)
+- Exception handling
+
+## Project Structure
